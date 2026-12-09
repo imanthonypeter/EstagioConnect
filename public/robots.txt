@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /inicio.html
+Disallow: /vagas.html
+Disallow: /estagios.html
+Disallow: /mensagens.html
+Disallow: /registos.html
+
+Sitemap: https://estagio-connect.vercel.app/sitemap.xml
