@@ -880,11 +880,8 @@
   color: var(--ink-secondary);
   line-height: 1.55;
 }
-.contact-main-grid {
-  display: grid;
-  grid-template-columns: 1.35fr 0.85fr;
-  gap: 20px;
-  align-items: stretch;
+.contact-main-wrap {
+  width: 100%;
 }
 .contact-form-panel {
   background: var(--surface);
