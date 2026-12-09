@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acesso à Plataforma — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body class="auth-screen-body">
+  <main class="auth-split-shell">
+    <!-- Left Architectural Glass Panel -->
+    <section class="auth-visual-pane" aria-label="Apresentação EstágioConnect">
+      <div class="auth-visual-bg" aria-hidden="true">
+        <svg class="auth-arch-svg" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#091526"/>
+              <stop offset="100%" stop-color="#173459"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0%" stop-color="#132B49"/>
+              <stop offset="100%" stop-color="#2B5B8E"/>
+            </linearGradient>
+            <linearGradient id="g3" x1="0" y1="0" x2="0.8" y2="1">
+              <stop offset="0%" stop-color="#1F4670"/>
+              <stop offset="100%" stop-color="#0B1E36"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="900" fill="url(#g1)"/>
+          <polygon points="0,0 440,0 260,420 0,310" fill="#102542" opacity="0.85"/>
+          <polygon points="440,0 800,0 800,360 260,420" fill="url(#g2)" opacity="0.72"/>
+          <polygon points="0,310 260,420 180,900 0,900" fill="#0B192E" opacity="0.9"/>
+          <polygon points="260,420 800,360 610,720 180,900" fill="url(#g3)" opacity="0.88"/>
+          <polygon points="800,360 800,900 180,900 610,720" fill="#081322" opacity="0.92"/>
+          <polygon points="340,120 690,80 540,460 260,420" fill="#3B76B4" opacity="0.18"/>
+          <polygon points="110,480 460,430 390,780 180,900" fill="#2A5B8C" opacity="0.22"/>
+          <!-- Crisp architectural mullions -->
+          <g stroke="rgba(186, 218, 255, 0.22)" stroke-width="1.5">
+            <line x1="440" y1="0" x2="260" y2="420"/>
+            <line x1="0" y1="310" x2="260" y2="420"/>
+            <line x1="260" y1="420" x2="800" y2="360"/>
+            <line x1="260" y1="420" x2="180" y2="900"/>
+            <line x1="800" y1="360" x2="610" y2="720"/>
+            <line x1="610" y1="720" x2="180" y2="900"/>
+            <line x1="340" y1="120" x2="540" y2="460"/>
+            <line x1="460" y1="430" x2="390" y2="780"/>
+            <line x1="0" y1="180" x2="800" y2="540" stroke-opacity="0.12"/>
+            <line x1="680" y1="0" x2="410" y2="900" stroke-opacity="0.14"/>
+          </g>
+        </svg>
+      </div>
+      <div class="auth-visual-scrim" aria-hidden="true"></div>
+
+      <div class="auth-visual-top">
+        <a href="/" class="auth-brand-white">
+          <svg width="34" height="20" viewBox="0 0 140 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="48" cy="40" r="27" stroke="#FFFFFF" stroke-width="9.5"/>
+            <circle cx="48" cy="40" r="4.8" fill="#FFFFFF"/>
+            <circle cx="92" cy="40" r="27" stroke="#34D399" stroke-width="9.5"/>
+            <circle cx="92" cy="40" r="4.8" fill="#34D399"/>
+            <path d="M70 19.8C74.5 25.1 77.2 32.0 77.2 40C77.2 48.0 74.5 54.9 70 60.2" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+          </svg>
+          <span>EstágioConnect</span>
+        </a>
+
+        <a href="/" class="auth-back-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          <span>Voltar ao site</span>
+        </a>
+      </div>
+
+      <div class="auth-visual-bottom">
+        <div class="auth-slide-content">
+          <h2 id="authSlideTitle">Conecte a escola. Integre a empresa. Formalize o estágio.</h2>
+          <p id="authSlideDesc">
+            Da publicação da vaga técnica à assinatura eletrónica do Termo de Compromisso, tudo num fluxo único e auditável.
+          </p>
+        </div>
+
+        <div class="auth-slide-dots" role="tablist" aria-label="Destaques da plataforma">
+          <button type="button" class="auth-dot is-active" data-slide="0" aria-label="Destaque 1"></button>
+          <button type="button" class="auth-dot" data-slide="1" aria-label="Destaque 2"></button>
+          <button type="button" class="auth-dot" data-slide="2" aria-label="Destaque 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right White Auth Card (100% Reference Structure) -->
+    <section class="auth-form-pane" aria-label="Autenticação">
+      <div class="auth-card">
+        <div class="auth-card-inner">
+          <div class="auth-card-head">
+            <h1 id="authHeading">Bem-vindo de volta!</h1>
+            <p id="authSubheading">Inicie sessão para gerir vagas, estágios e termos digitais.</p>
+          </div>
+
+          <!-- ENTRAR -->
+          <form id="formEntrar" class="auth-form">
+            <div id="authAlert" class="alert-box alert-amber hidden"></div>
+
+            <div class="field">
+              <label for="loginEmail" class="field-label">E-mail</label>
+              <input type="email" id="loginEmail" class="field-input" required autocomplete="email" placeholder="Introduza o seu e-mail" />
+            </div>
+
+            <div class="field">
+              <label for="loginSenha" class="field-label">Palavra-passe</label>
+              <div class="input-password-wrap">
+                <input type="password" id="loginSenha" class="field-input" required autocomplete="current-password" placeholder="Introduza a sua palavra-passe" />
+                <button type="button" class="btn-toggle-pw" data-target="loginSenha" aria-label="Mostrar palavra-passe">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="auth-row-between">
+              <label class="auth-check">
+                <input type="checkbox" id="rememberMe" checked />
+                <span>Lembrar-me</span>
+              </label>
+              <button type="button" id="btnForgotLink" class="auth-text-link">Esqueceu a palavra-passe?</button>
+            </div>
+
+            <button type="submit" id="btnSubmitLogin" class="btn btn-dark btn-lg" style="width: 100%;">Iniciar sessão</button>
+
+            <p class="auth-switch-footer">
+              Ainda não tem conta? <button type="button" class="auth-text-link strong" data-switch="cadastrar">Criar conta aqui</button>
+            </p>
+          </form>
+
+          <!-- CRIAR CONTA -->
+          <form id="formCadastrar" class="auth-form hidden">
+            <div id="cadAlert" class="alert-box alert-danger hidden"></div>
+
+            <div class="field">
+              <label for="cadTipo" class="field-label">Tipo de conta</label>
+              <select id="cadTipo" class="field-select">
+                <option value="aluno">Estudante Técnico</option>
+                <option value="empresa">Empresa Acolhedora</option>
+                <option value="escola">Instituição de Ensino / Orientador</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="cadNome" id="labelCadNome" class="field-label">Nome completo do estudante</label>
+              <input type="text" id="cadNome" class="field-input" required placeholder="Ex: Carlos Manuel" />
+            </div>
+
+            <div class="field">
+              <label for="cadInst" id="labelCadInst" class="field-label">Escola e curso técnico</label>
+              <input type="text" id="cadInst" class="field-input" required placeholder="Ex: Instituto Médio Politécnico • Informática" />
+            </div>
+
+            <div class="field">
+              <label for="cadEmail" class="field-label">E-mail</label>
+              <input type="email" id="cadEmail" class="field-input" required autocomplete="email" placeholder="nome@instituicao.ao" />
+            </div>
+
+            <div class="field">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <label for="cadSenha" class="field-label">Palavra-passe</label>
+                <span id="forcaTexto" class="field-hint">Mín. 8 caracteres</span>
+              </div>
+              <div class="input-password-wrap">
+                <input type="password" id="cadSenha" class="field-input" minlength="8" required autocomplete="new-password" placeholder="Crie uma palavra-passe segura" />
+                <button type="button" class="btn-toggle-pw" data-target="cadSenha" aria-label="Mostrar palavra-passe">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <div class="strength-track">
+                <div id="forcaBarra" class="strength-fill"></div>
+              </div>
+            </div>
+
+            <button type="submit" id="btnSubmitRegister" class="btn btn-dark btn-lg" style="width: 100%;">Criar conta</button>
+
+            <p class="auth-switch-footer">
+              Já tem uma conta? <button type="button" class="auth-text-link strong" data-switch="entrar">Iniciar sessão aqui</button>
+            </p>
+          </form>
+
+          <!-- RECUPERAR -->
+          <form id="formRecuperar" class="auth-form hidden">
+            <div id="recAlert" class="alert-box alert-danger hidden"></div>
+
+            <div class="field">
+              <label for="recEmail" class="field-label">E-mail registado</label>
+              <input type="email" id="recEmail" class="field-input" required placeholder="nome@instituicao.ao" />
+            </div>
+
+            <div class="field">
+              <label for="recNovaSenha" class="field-label">Nova palavra-passe</label>
+              <div class="input-password-wrap">
+                <input type="password" id="recNovaSenha" class="field-input" minlength="8" required placeholder="Mínimo 8 caracteres" />
+                <button type="button" class="btn-toggle-pw" data-target="recNovaSenha" aria-label="Mostrar palavra-passe">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" id="btnSubmitRecover" class="btn btn-dark btn-lg" style="width: 100%;">Redefinir palavra-passe</button>
+
+            <p class="auth-switch-footer">
+              Lembrou-se da palavra-passe? <button type="button" class="auth-text-link strong" data-switch="entrar">Voltar ao login</button>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/pages/conta.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <div class="contact-head-grid">
+        <h1>Contacte-nos</h1>
+        <p class="contact-head-note">
+          Diga-nos como a sua escola técnica ou empresa pretende integrar o EstágioConnect e responderemos em até 24 horas úteis.
+        </p>
+      </div>
+
+      <div class="contact-main-grid">
+        <!-- Form Panel -->
+        <form id="formContacto" class="contact-form-panel">
+          <div class="contact-form-grid">
+            <div class="field">
+              <label for="cNome" class="field-label">Nome completo</label>
+              <input type="text" id="cNome" class="field-input" required placeholder="O seu nome completo" />
+            </div>
+
+            <div class="field">
+              <label for="cEmail" class="field-label">E-mail</label>
+              <input type="email" id="cEmail" class="field-input" required placeholder="voce@instituicao.ao" />
+            </div>
+
+            <div class="field">
+              <label for="cTelefone" class="field-label">Telefone / WhatsApp</label>
+              <input type="tel" id="cTelefone" class="field-input" placeholder="+244 9XX XXX XXX" />
+            </div>
+
+            <div class="field">
+              <label for="cAssunto" class="field-label">Tipo de contacto</label>
+              <select id="cAssunto" class="field-select">
+                <option value="Parceria Escolar">Parceria com Instituição de Ensino</option>
+                <option value="Empresa Acolhedora">Registo de Empresa Acolhedora</option>
+                <option value="Suporte ao Estudante">Suporte ao Estudante</option>
+                <option value="Outro Assunto">Outro Assunto</option>
+              </select>
+            </div>
+
+            <div class="field contact-form-full">
+              <label for="cOrg" class="field-label">Instituição ou Empresa</label>
+              <input type="text" id="cOrg" class="field-input" placeholder="Ex: Instituto Médio Politécnico ou Empresa Lda" />
+            </div>
+
+            <div class="field contact-form-full">
+              <label for="cMensagem" class="field-label">Mensagem</label>
+              <textarea id="cMensagem" rows="4" class="field-textarea" required placeholder="Descreva a sua necessidade ou pedido de parceria..."></textarea>
+            </div>
+
+            <div class="contact-form-full contact-submit-row">
+              <button type="submit" id="btnEnviarContacto" class="btn btn-dark btn-lg">Enviar mensagem</button>
+              <button type="submit" class="btn-circle-arrow" aria-label="Submeter contacto">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Visual Side Card -->
+        <aside class="contact-visual-card" aria-label="Campus e colaboração">
+          <img src="/assets/contact-campus.jpg" alt="Espaço académico e empresarial moderno" />
+          <span class="contact-visual-pill">Luanda • Angola</span>
+        </aside>
+      </div>
+
+      <!-- 3-Column Info Row -->
+      <section class="contact-info-strip" aria-label="Canais diretos">
+        <div class="contact-info-item">
+          <div class="contact-info-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h2>Telefone &amp; WhatsApp</h2>
+          <p>+244 923 000 100<br/>+244 912 000 200</p>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h2>Horário de Atendimento</h2>
+          <p>Segunda a Sexta: 08h00 – 17h00<br/>Sábado e Domingo: Encerrado</p>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h2>Escreva-nos</h2>
+          <p>contacto@estagioconnect.ao<br/>parcerias@estagioconnect.ao</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/contactos.js"></script>
+</body>
+</html>

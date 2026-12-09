@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perguntas Frequentes (FAQs) — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <section class="faq-frame">
+        <div class="faq-header">
+          <h1>Perguntas Frequentes</h1>
+          <p>Respostas diretas sobre candidaturas, contas institucionais e assinatura do Termo de Compromisso.</p>
+        </div>
+
+        <div id="faqList" class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="faq-q-left">
+                <span class="faq-num">1</span>
+                <span class="faq-q-text">Quem pode criar conta no EstágioConnect?</span>
+              </span>
+              <span class="faq-toggle-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p>
+                  A plataforma está aberta a três perfis: estudantes do ensino técnico e profissional, empresas acolhedoras com vagas de estágio curricular e instituições de ensino ou professores orientadores.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span class="faq-q-left">
+                <span class="faq-num">2</span>
+                <span class="faq-q-text">Como funciona a assinatura eletrónica do Termo de Compromisso?</span>
+              </span>
+              <span class="faq-toggle-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p>
+                  Após a candidatura do estudante a uma vaga, o pedido aparece na página de Estágios como "Pendente de assinatura". Ao clicar em "Aprovar e assinar", o responsável desenha a assinatura no canvas digital, que é gravada na base de dados com data, hora e um código único de validação (EC-XXXXXX).
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="faq-q-left">
+                <span class="faq-num">3</span>
+                <span class="faq-q-text">Os dados e contas ficam guardados de forma real?</span>
+              </span>
+              <span class="faq-toggle-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p>
+                  Sim. Todas as contas, sessões, publicações, vagas, candidaturas, assinaturas e mensagens são persistidas num servidor Node.js com base de dados SQLite, palavras-passe encriptadas com salt e registo de auditoria.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="faq-q-left">
+                <span class="faq-num">4</span>
+                <span class="faq-q-text">Uma empresa pode publicar vagas para várias áreas técnicas?</span>
+              </span>
+              <span class="faq-toggle-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p>
+                  Sim. Na página de Vagas, qualquer empresa autenticada pode publicar múltiplas oportunidades especificando a área técnica (Informática, Redes, Gestão ou Electromecânica), carga horária, localização e plano de atividades.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="faq-q-left">
+                <span class="faq-num">5</span>
+                <span class="faq-q-text">Como recupero o acesso se esquecer a minha palavra-passe?</span>
+              </span>
+              <span class="faq-toggle-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p>
+                  Na página de Acesso (/conta.html), clique em "Esqueceu a palavra-passe?", introduza o e-mail registado e defina uma nova palavra-passe segura. A alteração é registada imediatamente no histórico de auditoria.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="faq-footer-note">
+          <span>Ainda tem alguma dúvida?</span>
+          <a href="/contactos.html" class="bloom-inline-link">Contacte-nos →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/faqs.js"></script>
+</body>
+</html>

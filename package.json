@@ -1,0 +1,13 @@
+{
+  "name": "estagioconnect",
+  "version": "2.0.0",
+  "description": "Plataforma EstágioConnect — Conectando escola, estudante e empresa com backend real em Node.js e SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

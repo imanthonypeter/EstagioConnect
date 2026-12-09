@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensagens — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <div class="panel chat-panel">
+        <div class="chat-header">
+          <div>
+            <h1 style="font-size: 1.0625rem;">Canal de Acompanhamento de Estágio</h1>
+            <p style="font-size: 0.8125rem; color: var(--ink-secondary);">Comunicação direta entre estudante, empresa e orientador</p>
+          </div>
+          <span class="badge badge-green">Canal ativo</span>
+        </div>
+
+        <div id="listaMensagensChat" class="chat-messages">
+          <div style="text-align: center; color: var(--ink-muted); font-size: 0.875rem; margin: auto;">A carregar mensagens...</div>
+        </div>
+
+        <form id="formMensagem" class="chat-form">
+          <input type="text" id="inputMensagem" class="field-input" style="border-radius: var(--radius-pill);" required placeholder="Escreva uma mensagem de acompanhamento..." />
+          <button type="submit" id="btnEnviarMensagem" class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/mensagens.js"></script>
+</body>
+</html>

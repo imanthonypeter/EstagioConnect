@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vagas de Estágio — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Vagas de estágio curricular</h1>
+          <p>Oportunidades publicadas por empresas acolhedoras e instituições parceiras.</p>
+        </div>
+        <button type="button" id="btnToggleFormVaga" class="btn btn-primary">+ Publicar vaga</button>
+      </div>
+
+      <!-- Publish Vaga Form -->
+      <form id="formNovaVaga" class="panel panel-pad hidden" style="margin-bottom: 24px; display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
+          <h2 style="font-size: 1.0625rem;">Publicar nova oportunidade</h2>
+          <button type="button" id="btnCloseFormVaga" class="btn btn-ghost btn-sm">Fechar</button>
+        </div>
+
+        <div class="form-grid-3">
+          <div class="field">
+            <label for="vagaTitulo" class="field-label">Título da vaga</label>
+            <input type="text" id="vagaTitulo" class="field-input" required placeholder="Ex: Estagiário de Redes" />
+          </div>
+          <div class="field">
+            <label for="vagaEmpresa" class="field-label">Empresa</label>
+            <input type="text" id="vagaEmpresa" class="field-input" required placeholder="Nome da empresa" />
+          </div>
+          <div class="field">
+            <label for="vagaArea" class="field-label">Área técnica</label>
+            <select id="vagaArea" class="field-select">
+              <option value="Informática">Informática</option>
+              <option value="Redes">Redes e Telecomunicações</option>
+              <option value="Gestão">Contabilidade e Gestão</option>
+              <option value="Electromecânica">Electromecânica</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="vagaLocal" class="field-label">Localização e regime</label>
+            <input type="text" id="vagaLocal" class="field-input" required placeholder="Ex: Luanda • Presencial" />
+          </div>
+          <div class="field">
+            <label for="vagaHoras" class="field-label">Carga horária</label>
+            <input type="text" id="vagaHoras" class="field-input" required placeholder="Ex: 400 horas" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="vagaDesc" class="field-label">Plano de atividades</label>
+          <textarea id="vagaDesc" rows="3" class="field-textarea" required placeholder="Descreva as atividades técnicas e objetivos do estágio..."></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 10px;">
+          <button type="button" id="btnCancelFormVaga" class="btn btn-secondary">Cancelar</button>
+          <button type="submit" id="btnSubmitVaga" class="btn btn-emerald">Publicar vaga</button>
+        </div>
+      </form>
+
+      <!-- Search & Filter Toolbar -->
+      <div class="vagas-toolbar">
+        <input type="search" id="filtroBusca" class="field-input" style="max-width: 340px;" placeholder="Pesquisar por título, empresa ou local..." />
+        <select id="filtroArea" class="field-select" style="max-width: 240px;">
+          <option value="">Todas as áreas técnicas</option>
+          <option value="Informática">Informática</option>
+          <option value="Redes">Redes e Telecomunicações</option>
+          <option value="Gestão">Contabilidade e Gestão</option>
+          <option value="Electromecânica">Electromecânica</option>
+        </select>
+      </div>
+
+      <!-- Master-Detail Layout -->
+      <div class="vagas-master-detail">
+        <div id="listaVagasColuna" class="vagas-list">
+          <div class="panel panel-pad">
+            <div class="skeleton-line" style="width: 70%; margin-bottom: 8px;"></div>
+            <div class="skeleton-line" style="width: 45%;"></div>
+          </div>
+        </div>
+        <div id="detalheVagaColuna" class="panel vaga-detail">
+          <p style="font-size: 0.875rem; color: var(--ink-muted);">Selecione uma vaga para consultar os detalhes.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/vagas.js"></script>
+</body>
+</html>

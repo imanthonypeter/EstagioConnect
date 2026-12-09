@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estágios e Termos — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Estágios e termos de compromisso</h1>
+          <p>Acompanhamento de candidaturas, formalização e assinatura eletrónica no navegador.</p>
+        </div>
+        <a href="/vagas.html" class="btn btn-secondary">Explorar vagas</a>
+      </div>
+
+      <div class="panel panel-table">
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Estudante</th>
+                <th>Vaga / Empresa</th>
+                <th>Estado</th>
+                <th>Código</th>
+                <th style="text-align: right;">Ação</th>
+              </tr>
+            </thead>
+            <tbody id="tabelaEstagiosBody">
+              <tr>
+                <td colspan="5" style="padding: 32px; text-align: center; color: var(--ink-muted);">A carregar estágios...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal: Assinatura Eletrónica -->
+  <div id="modalAssinatura" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog" style="display: flex; flex-direction: column; gap: 16px;">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
+        <div>
+          <h2 id="modalTitle" style="font-size: 1.0625rem;">Termo de Compromisso de Estágio</h2>
+          <p style="font-size: 0.8125rem; color: var(--ink-secondary); margin-top: 2px;">Assine no campo abaixo para formalizar o documento</p>
+        </div>
+        <button type="button" id="btnFecharModal" class="btn btn-ghost btn-sm" aria-label="Fechar janela">Fechar</button>
+      </div>
+
+      <div id="documentoTermoPreview" class="termo-preview-box"></div>
+
+      <div class="field">
+        <label for="canvasAssinatura" class="field-label">Assinatura eletrónica</label>
+        <canvas id="canvasAssinatura" width="500" height="150"></canvas>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between;">
+        <button type="button" id="btnLimparAssinatura" class="btn btn-ghost btn-sm">Limpar traço</button>
+        <button type="button" id="btnConfirmarAssinatura" class="btn btn-emerald">Aprovar e assinar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Visualizar Termo Assinado -->
+  <div id="modalVerTermo" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="verTermoTitle">
+    <div class="modal-dialog" style="display: flex; flex-direction: column; gap: 16px;">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
+        <div>
+          <h2 id="verTermoTitle" style="font-size: 1.0625rem;">Comprovativo de Termo Assinado</h2>
+          <p style="font-size: 0.8125rem; color: var(--ink-secondary); margin-top: 2px;">Documento validado e registado na base de dados</p>
+        </div>
+        <button type="button" id="btnFecharVerTermo" class="btn btn-ghost btn-sm">Fechar</button>
+      </div>
+      <div id="verTermoConteudo" class="termo-preview-box"></div>
+      <div id="verTermoAssinaturaImg" style="border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px; background: var(--surface); text-align: center;"></div>
+    </div>
+  </div>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/estagios.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap">
+      <article class="legal-doc">
+        <h1>Política de Privacidade</h1>
+        <p class="legal-meta">Última atualização: Dezembro de 2026 • EstágioConnect (Luanda)</p>
+
+        <h2>1. Dados Recolhidos</h2>
+        <p>Recolhemos exclusivamente os dados necessários para o funcionamento do ecossistema de estágios:</p>
+        <ul>
+          <li>Dados de identificação e perfil: nome, e-mail, tipo de conta (estudante, empresa ou escola) e instituição/curso.</li>
+          <li>Dados de atividade: publicações, vagas criadas, candidaturas submetidas, mensagens no canal de acompanhamento e assinatura eletrónica do Termo de Compromisso.</li>
+        </ul>
+
+        <h2>2. Segurança e Armazenamento</h2>
+        <p>
+          As palavras-passe são armazenadas exclusivamente sob forma encriptada através de algoritmo criptográfico com <em>salt</em> aleatório (<span class="mono-code">scrypt</span>). As sessões utilizam cookies <span class="mono-code">HttpOnly</span> inacessíveis a scripts externos.
+        </p>
+
+        <h2>3. Partilha de Informação</h2>
+        <p>
+          Os dados das candidaturas e Termos de Compromisso são partilhados apenas entre o estudante, a empresa acolhedora e a instituição de ensino envolvidas no processo de estágio. Não vendemos nem cedemos dados a terceiros.
+        </p>
+
+        <h2>4. Direitos do Titular</h2>
+        <p>
+          Pode solicitar a atualização ou remoção dos seus dados a qualquer momento através do nosso formulário em <a href="/contactos.html" style="color: var(--accent); font-weight: 600;">Contactos</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module">
+    import { initShell } from '/js/ui.js';
+    initShell({ activeNav: '', requireAuth: false });
+  </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EstágioConnect — Conectando escola e empresa</title>
+  <meta name="description" content="Plataforma de gestão de estágios curriculares para instituições de ensino técnico, empresas acolhedoras e estudantes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main style="flex: 1;">
+    <!-- Framed Editorial Hero Card -->
+    <section class="bloom-hero-section">
+      <div class="wrap">
+        <div class="bloom-hero-card">
+          <div class="bloom-hero-content">
+            <svg width="34" height="20" viewBox="0 0 140 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="48" cy="40" r="27" stroke="#1B66B1" stroke-width="10"/>
+              <circle cx="48" cy="40" r="4.8" fill="#1B66B1"/>
+              <circle cx="92" cy="40" r="27" stroke="#006E54" stroke-width="10"/>
+              <circle cx="92" cy="40" r="4.8" fill="#006E54"/>
+              <path d="M70 19.8C74.5 25.1 77.2 32.0 77.2 40C77.2 48.0 74.5 54.9 70 60.2" stroke="#1B66B1" stroke-width="10" stroke-linecap="round"/>
+            </svg>
+            <h1 class="bloom-hero-title">Onde o talento encontra a prática.</h1>
+            <p class="bloom-hero-sub">
+              Uma plataforma única que liga escolas técnicas, empresas acolhedoras e estudantes — da vaga ao termo assinado.
+            </p>
+            <a href="/conta.html?tab=cadastrar" class="btn btn-dark">Começar agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial 2-Column Intro + 3-Card Asymmetric Bento -->
+    <section id="ecossistema" class="bloom-intro-section">
+      <div class="wrap">
+        <div class="bloom-split-intro">
+          <div>
+            <h2>O que é o EstágioConnect?</h2>
+            <a href="/conta.html?tab=entrar&next=/vagas.html" data-vagas-link class="btn btn-dark btn-sm" style="margin-top: 18px;">Explorar vagas</a>
+          </div>
+          <p class="bloom-intro-copy">
+            O EstágioConnect é um sistema completo de gestão de estágios curriculares que substitui a papelada dispersa por candidaturas digitais, acompanhamento triangular e assinatura eletrónica verificável no navegador.
+          </p>
+        </div>
+
+        <div class="bloom-bento-row">
+          <article class="bloom-card bloom-card-light">
+            <div>
+              <h3>Vagas curadas por área técnica</h3>
+            </div>
+            <div class="bloom-card-foot">
+              <p>Empresas publicam oportunidades por curso, carga horária e localização para candidaturas diretas.</p>
+              <a href="/conta.html?tab=entrar&next=/vagas.html" data-vagas-link class="bloom-inline-link">Ver oportunidades →</a>
+            </div>
+          </article>
+
+          <article class="bloom-card bloom-card-dark">
+            <h3>100% digital e rastreável</h3>
+            <p>Assinatura eletrónica desenhada no navegador com emissão imediata de código único e registo cronológico.</p>
+          </article>
+
+          <article class="bloom-card bloom-card-dark">
+            <h3>Ligação direta escola-empresa</h3>
+            <p>Estudante, supervisor da empresa e professor orientador acompanham cada etapa no mesmo canal oficial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Database Opportunities Strip -->
+    <section class="bloom-strip-section" aria-label="Oportunidades em tempo real">
+      <div class="wrap bloom-strip-inner">
+        <span class="bloom-strip-label">Oportunidades publicadas na plataforma</span>
+        <div id="heroLiveVagas" class="bloom-strip-items">
+          <span style="font-size: 0.875rem; color: var(--ink-muted);">A carregar...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases Asymmetric Split -->
+    <section id="fluxo" class="bloom-cases-section">
+      <div class="wrap bloom-cases-grid">
+        <div class="bloom-cases-left">
+          <h2>Casos de uso</h2>
+          <p>
+            Estruturado para instituições de ensino médio técnico, empresas acolhedoras e estudantes que precisam de formalizar estágios com rapidez e segurança.
+          </p>
+        </div>
+
+        <article class="bloom-case-card">
+          <div class="bloom-case-copy">
+            <h3>Empresas &amp; Instituições</h3>
+            <p>
+              Publique vagas técnicas, acompanhe candidaturas em tempo real, comunique com orientadores e aprove termos de compromisso digitais sem deslocações.
+            </p>
+            <a href="/conta.html?tab=cadastrar" class="bloom-inline-link">→ Criar conta institucional</a>
+          </div>
+          <div class="bloom-case-media">
+            <img src="/assets/institution-building.jpg" alt="Maquete arquitetónica de instituição técnica e empresa" loading="lazy" />
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/landing.js"></script>
+</body>
+</html>

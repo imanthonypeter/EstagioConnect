@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Início — EstágioConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body>
+  <header id="siteHeader" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="wrap feed-layout">
+      <!-- Profile Sidebar -->
+      <aside class="panel" style="overflow: hidden;">
+        <div class="profile-banner"></div>
+        <div class="profile-body">
+          <div id="avatarCard" class="profile-avatar-lg">EC</div>
+          <h2 id="nomeCard" style="font-size: 1.0625rem; margin-top: 10px;">—</h2>
+          <p id="subtituloCard" style="font-size: 0.8125rem; color: var(--ink-secondary); margin-top: 2px;">—</p>
+          <p id="emailCard" style="font-size: 0.75rem; color: var(--accent); font-weight: 500; margin-top: 4px;">—</p>
+
+          <div class="profile-stats">
+            <div class="profile-stat-row">
+              <span>Vagas disponíveis</span>
+              <strong id="statVagasLeft" style="color: var(--accent);">0</strong>
+            </div>
+            <div class="profile-stat-row">
+              <span>Estágios registados</span>
+              <strong id="statEstagiosLeft" style="color: var(--emerald);">0</strong>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Central Feed -->
+      <section aria-label="Feed de atualizações">
+        <form id="formNovoPost" class="panel composer-box">
+          <div style="display: flex; gap: 12px; align-items: flex-start;">
+            <div id="avatarComposer" class="user-avatar" style="width: 38px; height: 38px; font-size: 0.8125rem;">EC</div>
+            <div style="flex: 1;">
+              <textarea id="textoPost" class="composer-textarea" required placeholder="Partilhe uma atualização institucional, comunicado ou nota de acompanhamento..."></textarea>
+              <div class="composer-actions">
+                <a href="/vagas.html" class="btn btn-ghost btn-sm">Explorar vagas</a>
+                <button type="submit" id="btnPublicarPost" class="btn btn-primary btn-sm">Publicar</button>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div id="feedLista">
+          <div class="panel panel-pad">
+            <div class="skeleton-line" style="width: 40%; margin-bottom: 12px;"></div>
+            <div class="skeleton-line" style="width: 90%;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Recent Vagas -->
+      <aside class="panel panel-pad">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+          <h3 style="font-size: 0.9375rem;">Vagas recentes</h3>
+          <a href="/vagas.html" style="font-size: 0.8125rem; font-weight: 600; color: var(--accent);">Ver todas</a>
+        </div>
+        <div id="vagasLaterais" style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="skeleton-line" style="width: 100%; height: 48px;"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script type="module" src="/js/pages/inicio.js"></script>
+</body>
+</html>
