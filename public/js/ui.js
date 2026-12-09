@@ -226,7 +226,113 @@ export async function initShell({ activeNav = '', requireAuth = false } = {}) {
 
   initCookieBanner();
   initPageTransitions();
+  initSmoothScroll();
   return user;
+}
+
+export function initSmoothScroll() {
+  if (window.__ecSmoothScrollBound) return;
+  window.__ecSmoothScrollBound = true;
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia('(pointer: coarse)').matches) return;
+
+  let currentY = window.scrollY;
+  let targetY = window.scrollY;
+  let rafId = null;
+  let lastTime = 0;
+  let isTicking = false;
+
+  const getMaxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+
+  const hasScrollableParent = el => {
+    let node = el;
+    while (node && node !== document.body && node !== document.documentElement) {
+      const style = window.getComputedStyle(node);
+      const overflowY = style.overflowY;
+      if ((overflowY === 'auto' || overflowY === 'scroll') && node.scrollHeight > node.clientHeight + 1) {
+        return true;
+      }
+      node = node.parentElement;
+    }
+    return false;
+  };
+
+  const step = now => {
+    if (!lastTime) lastTime = now;
+    const dt = Math.min(0.05, (now - lastTime) / 1000);
+    lastTime = now;
+
+    // Frame-rate independent exponential damping (Lenis-style feel)
+    const factor = 1 - Math.exp(-10.5 * dt);
+    currentY += (targetY - currentY) * factor;
+
+    isTicking = true;
+    window.scrollTo(0, currentY);
+    isTicking = false;
+
+    if (Math.abs(targetY - currentY) > 0.35) {
+      rafId = requestAnimationFrame(step);
+    } else {
+      isTicking = true;
+      window.scrollTo(0, targetY);
+      isTicking = false;
+      currentY = targetY;
+      rafId = null;
+      lastTime = 0;
+    }
+  };
+
+  const startLoop = () => {
+    if (!rafId) {
+      lastTime = 0;
+      rafId = requestAnimationFrame(step);
+    }
+  };
+
+  window.addEventListener(
+    'wheel',
+    e => {
+      if (e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+      if (hasScrollableParent(e.target)) return;
+
+      e.preventDefault();
+      let delta = e.deltaY;
+      if (e.deltaMode === 1) delta *= 32;
+      else if (e.deltaMode === 2) delta *= window.innerHeight;
+
+      targetY = Math.min(getMaxScroll(), Math.max(0, targetY + delta));
+      startLoop();
+    },
+    { passive: false }
+  );
+
+  // Sync if user drags scrollbar, uses keyboard, or anchor jumps
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!isTicking && !rafId) {
+        currentY = window.scrollY;
+        targetY = window.scrollY;
+      }
+    },
+    { passive: true }
+  );
+
+  // Smooth anchor scrolling
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const id = link.getAttribute('href').slice(1);
+    if (!id) return;
+    const targetEl = document.getElementById(id);
+    if (!targetEl) return;
+
+    e.preventDefault();
+    const top = targetEl.getBoundingClientRect().top + window.scrollY - 72;
+    targetY = Math.min(getMaxScroll(), Math.max(0, top));
+    startLoop();
+  });
 }
 
 export function initCookieBanner() {
