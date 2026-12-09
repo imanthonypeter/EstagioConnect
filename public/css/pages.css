@@ -286,8 +286,8 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding: 32px 40px 44px;
+  justify-content: flex-start;
+  padding: 32px 40px 40px;
   color: #FFFFFF;
   overflow: hidden;
 }
@@ -352,6 +352,8 @@
 
 .auth-visual-bottom {
   max-width: 46ch;
+  margin-block: auto;
+  padding-top: 24px;
 }
 
 .auth-slide-content {
